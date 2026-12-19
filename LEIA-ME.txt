@@ -1,0 +1,2 @@
+VÔLEI MIX 2.0
+Abra index.html no computador para uso local. Para instalar no iPhone, publique todos os arquivos em um site HTTPS (por exemplo GitHub Pages), abra o endereço no Safari, toque em Compartilhar > Adicionar à Tela de Início. Abra online uma vez para preparar o cache offline. Os dados ficam no navegador/dispositivo; não há sincronização entre aparelhos. Faça backups na aba Ranking. O CSV exporta estatísticas individuais; o JSON guarda sessões e cadastro. Não apague os dados do site sem backup.
